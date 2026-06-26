@@ -2,10 +2,7 @@ package com.example.JPA.Hibernate.SpringBoot.entity;
 
 import com.example.JPA.Hibernate.SpringBoot.entity.type.BloodGroup;
 import jakarta.persistence.*;
-import lombok.Builder;
-import lombok.Getter;
-import lombok.Setter;
-import lombok.ToString;
+import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDate;
@@ -26,6 +23,8 @@ import java.util.List;
 )
 @Getter
 @Setter
+@AllArgsConstructor
+@NoArgsConstructor
 @Builder
 public class patient {
     @Id
